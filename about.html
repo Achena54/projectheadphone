@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    <!-- ------------------- font awesome cdn ------------------ -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/regular.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/solid.min.css">
+    <!-- -------------------------- aos --------------------------- -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- ------------------ css link ----------------- -->
+    <link rel="stylesheet" href="./output/style.css">
+</head>
+
+<body>
+    <header>
+        <!-- --------------------- navbar --------------------- -->
+        <header class="bg-white shadow-md relative z-50">
+            <div class="container mx-auto px-4">
+                <nav class="flex items-center justify-between py-4">
+
+                    <!-- Logo -->
+                    <div>
+                        <a href="./index.html">
+                            <img src="./images/home/navlogo.jpg" alt="logo" class="h-10 w-auto">
+                        </a>
+                    </div>
+
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:block">
+                        <ul class="flex items-center space-x-8">
+                            <li>
+                                <a href="./index.html"
+                                    class="font-semibold text-lg text-gray-700 hover:text-purple-600 transition">
+                                    Home
+                                </a>
+                            </li>
+                            <li>
+                                <a href="./products.html"
+                                    class="font-semibold text-lg text-gray-700 hover:text-purple-600 transition">
+                                    Products
+                                </a>
+                            </li>
+                            <li>
+                                <a href="./about.html" class="font-semibold text-lg text-purple-600 ">
+                                    About Us
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Desktop Right Icons -->
+                    <div class="hidden md:block">
+                        <ul class="flex items-center space-x-6">
+
+                            <li>
+                                <a href="./login.html"
+                                    class="text-purple-600 text-lg font-semibold hover:text-purple-800 transition">
+                                    Login
+                                </a>
+                            </li>
+
+                            <li>
+                                <div class="relative">
+                                    <a href="#">
+                                        <i class="fa-solid fa-bag-shopping text-lg"></i>
+                                    </a>
+                                    <span class="absolute -top-2 -right-3 bg-purple-600 
+                text-white text-xs px-1.5 rounded-full">
+                                        0
+                                    </span>
+                                </div>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    <i class="fa-solid fa-arrow-up-right-dots text-lg"></i>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <!-- Mobile Toggle Button -->
+                    <button id="menuBtn" class="md:hidden text-2xl text-gray-700">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                </nav>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md w-full">
+
+                <ul class="flex flex-col items-center py-6 space-y-5">
+
+                    <li>
+                        <a href="./index.html"
+                            class="font-semibold text-lg text-gray-700 hover:text-purple-600 transition">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./products.html"
+                            class="font-semibold text-lg text-gray-700 hover:text-purple-600 transition">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./about.html"
+                            class="font-semibold text-lg text-gray-700 hover:text-purple-600 transition">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./login.html"
+                            class="text-[#424242] text-[18px] lg:text-[20px] font-semibold hover:text-[#9179FE] transition">
+                            login
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </header>
+    </header>
+    <main>
+        <!-- --------------------- banner --------------------- -->
+        <section class="banner 
+         w-full min-h-[400px] md:min-h-screen 
+         bg-center bg-cover bg-no-repeat 
+         flex items-center justify-center" 
+         style="background-image:url('./images/wirelessheadset/wirelessheadsetbanner.png')">
+
+            <div class="container text-center px-4">
+
+                <h1 class="text-white capitalize font-poppins 
+               text-3xl sm:text-4xl md:text-5xl lg:text-6xl 
+               font-semibold">
+                    about us
+                </h1>
+
+                <div class="text-white font-normal 
+                text-sm sm:text-base md:text-lg capitalize font-poppins mt-3">
+
+                    <span class="opacity-80">home</span> /
+                    <span class="opacity-80">products</span> /
+                    <span class="text-purple-300 hover:text-amber-300">about us</span>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ------------------------ bass perfectionist ---------------------- -->
+        <section class="bass py-16 md:py-24">
+            <div class="container mx-auto px-4 
+              grid grid-cols-1 md:grid-cols-2 
+              gap-10 items-center" data-aos="fade-down" data-aos-duration="2000">
+
+                <!-- TEXT PART -->
+                <div>
+                    <h2 class="font-poppins font-semibold 
+                 text-2xl sm:text-3xl md:text-4xl 
+                 mb-6 md:mb-10 text-[#424242]">
+                        The Bass Perfectionist
+                    </h2>
+
+                    <p class="font-inter font-normal 
+                text-sm sm:text-base md:text-lg 
+                text-[#000000] leading-relaxed mb-6">
+                        Nam tempus turpis at metus scelerisque placerat nulla deumantos solicitud felis.
+                        Pellentesque dia tempus turpis at metus scelerisque placerat nulla deumantos
+                        solicitud felis. Pellentesque dia tempus turpis at metus scelerisque placerat
+                        nulla deumantos solicitud felis.
+                    </p>
+
+                    <p class="font-inter font-normal 
+                text-sm sm:text-base md:text-lg 
+                text-[#000000] leading-relaxed 
+                md:pl-12 italic">
+                        "Quisque volutpat mattis eros. Nullam malesuada erat ut ki diaml ka dhuddu
+                        pochu turpis. Suspendisse urna nibh, viverra non, semper suscipit,
+                        posuere a, pede."
+                    </p>
+
+                    <div class="flex items-center justify-center md:justify-start mt-6 space-x-3">
+                        <img src="./images/about/line.png" alt="line" class="w-12">
+                        <p class="font-medium">Julia Donovan</p>
+                    </div>
+                </div>
+
+                <!-- IMAGE PART -->
+                <div>
+                    <figure>
+                        <img src="./images/about/blackheadphoneimg.png" alt="headphone img"
+                            class="w-full max-w-md md:max-w-full mx-auto">
+                    </figure>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ------------------------images -------------------------------------- -->
+        <section class="images py-16 md:py-24">
+            <div class="container mx-auto px-4 
+              grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Left Column -->
+                <div class="space-y-6">
+
+                    <figure class="overflow-hidden rounded-xl group">
+                        <img src="./images/about/pinkimg.png" alt="headphone" class="w-full transition duration-500 ease-in-out 
+                    transform group-hover:scale-110 group-hover:rotate-1">
+                    </figure>
+
+                    <figure class="overflow-hidden rounded-xl group">
+                        <img src="./images/about/blackheadphoneimg1.png" alt="headphone img1" class="w-full transition duration-500 ease-in-out 
+                    transform group-hover:scale-110">
+                    </figure>
+
+                </div>
+
+                <!-- Right Column -->
+                <div class="space-y-6">
+
+                    <figure class="overflow-hidden rounded-xl group">
+                        <img src="./images/about/blackheadphoneimg2.png" alt="headphone img2" class="w-full transition duration-500 ease-in-out 
+                    transform group-hover:scale-110 group-hover:-rotate-1">
+                    </figure>
+
+                    <div class="grid grid-cols-2 gap-6">
+
+                        <figure class="overflow-hidden rounded-xl group">
+                            <img src="./images/about/whiteheadphone.png" alt="headphone img3" class="w-full transition duration-500 ease-in-out 
+                      transform group-hover:scale-110">
+                        </figure>
+
+                        <div class="space-y-6">
+
+                            <figure class="overflow-hidden rounded-xl group">
+                                <img src="./images/about/headphoneimg.png" alt="headphone img4" class="w-full transition duration-500 ease-in-out 
+                        transform group-hover:scale-110">
+                            </figure>
+
+                            <figure class="overflow-hidden rounded-xl group">
+                                <img src="./images/about/whitewiredimg.png" alt="headphone img5" class="w-full transition duration-500 ease-in-out 
+                        transform group-hover:scale-110 group-hover:rotate-2">
+                            </figure>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ----------------------------- quality ------------------------- -->
+        <section class="quality py-16 md:py-24">
+            <div class="container mx-auto px-4 
+              grid grid-cols-1 md:grid-cols-2 
+              gap-10 items-center" data-aos="fade-down" data-aos-duration="2000">
+
+                <!-- TEXT PART -->
+                <div>
+
+                    <h3 class="font-poppins font-semibold 
+                 text-2xl sm:text-3xl md:text-4xl 
+                 mb-6 md:mb-8 text-[#424242]">
+                        Fine Quality, Fine Engineering
+                    </h3>
+
+                    <p class="font-inter font-normal 
+                text-sm sm:text-base md:text-lg 
+                text-[#000000] leading-relaxed 
+                mb-6 md:mb-10 max-w-xl">
+                        Pellentesque lobortis, turpis et aliquam interdum, justo lacus cursus sem,
+                        eget euismod sem nisi vitae sapien. Aliquam eu dui finibus magna eleifend
+                        dictum et vitae tortor. Integer luctus nec ligula et congue.
+                        Cras consectetur vulputate gravida.
+                    </p>
+
+                    <button class="border-2 border-[#955AA4] 
+               px-6 py-3 rounded-xl 
+               capitalize font-poppins font-semibold 
+               text-base md:text-lg text-[#000000] 
+               transition duration-300 
+               hover:bg-purple-600 hover:text-white">
+                        View Products
+                    </button>
+
+                </div>
+
+                <!-- IMAGE PART -->
+                <div class="flex justify-center md:justify-end">
+                    <figure>
+                        <img src="./images/about/whiteheadphone2.png" alt="headphone" class="w-full max-w-md md:max-w-lg  transition duration-500 ease-in-out 
+                    transform group-hover:scale-110 group-hover:rotate-1">
+                    </figure>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    <!-- --------------------------- footer ---------------------------------- -->
+    <footer>
+        <section class="footer py-[108px] bg-[#424242] text-white">
+            <div class="container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-[20px]">
+                <div>
+                    <ul>
+                        <li class="pb-[24px]"><i class="fa-solid fa-location-dot"></i> 533 South Brown Dr. Marietta, GA
+                            30008</li>
+                        <li class="pb-[24px]"><i class="fa-solid fa-phone"></i> 000-123-45678</li>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><i class="fa-solid fa-envelope"></i> <a
+                                href="#">support@example.com</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="pb-[24px] capitalize">information</p>
+                    <ul>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">About us</a></li>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">contact us</a></li>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">Help & FAQ's</a></li>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">Working Hours</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="pb-[24px] capitalize">support</p>
+                    <ul>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">Order Return</a></li>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">Privacy Policy</a></li>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">Shipping Details</a></li>
+                        <li class="pb-[24px] hover:text-orange-300 transition"><a href="#">Online Payment</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="capitalize pb-[24px]">sign up and save</p>
+                    <div class="flex rounded-md overflow-hidden mt-[5px] pb-[24px]">
+                        <form class="bg-[white] relative">
+                            <input type="mail" id="mail"
+                                class="mail flex-1 px-3 py-2 text-sm text-gray-700 outline-none"
+                                placeholder="Email address">
+                        </form>
+                        <button class="bg-[#5a5a5a] px-4 text-sm text-white hover:bg-[#4a4a4a] transition">
+                            Sign up
+                        </button>
+                    </div>
+                    <p class="text-xs text-gray-300 mt-3 leading-relaxed">
+                        Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.
+                    </p>
+                </div>
+            </div>
+            <div class="border-t-[1px] border-t-white">
+                <p class="text-center pt-[70px] capitalize">2025 designed <a href="#"
+                        class="hover:text-orange-300 transition">soundex</a></p>
+            </div>
+        </section>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
